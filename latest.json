@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.11",
-  "publishedAt": "2026-10-23T18:29:07.400Z",
+  "version": "1.1.0",
+  "publishedAt": "2026-12-10T13:07:57.711Z",
   "assets": [
     {
       "id": "macos-arm64-dmg",
-      "filename": "quory-1.0.11-mac-arm64.dmg",
-      "size": 144608487,
-      "sha256": "8ad4b81dfecec06f2184a3139bd0441160d1e6eb46185671499beb859fea8a07",
-      "url": "https://github.com/CNimmo16/quory/releases/download/%40quory%2Fclient%401.0.11/quory-1.0.11-mac-arm64.dmg"
+      "filename": "quory-1.1.0-mac-arm64.dmg",
+      "size": 144665732,
+      "sha256": "6da96f61d39ea5c87695137ce730b05e3d9e0da635864efb2ce4f11ef3adb12e",
+      "url": "https://github.com/CNimmo16/quory/releases/download/%40quory%2Fclient%401.1.0/quory-1.1.0-mac-arm64.dmg"
     },
     {
       "id": "macos-x64-dmg",
-      "filename": "quory-1.0.11-mac-x64.dmg",
-      "size": 153206779,
-      "sha256": "f84dbe5738a1544eee5a2126f52cceb8d71f688794fd52246bfecbca125a41b8",
-      "url": "https://github.com/CNimmo16/quory/releases/download/%40quory%2Fclient%401.0.11/quory-1.0.11-mac-x64.dmg"
+      "filename": "quory-1.1.0-mac-x64.dmg",
+      "size": 153259186,
+      "sha256": "71d820fe50dbcd837e2d4948b2a26e45af18de2b6e243418b6942d9011df6951",
+      "url": "https://github.com/CNimmo16/quory/releases/download/%40quory%2Fclient%401.1.0/quory-1.1.0-mac-x64.dmg"
     },
     {
       "id": "windows-x64-exe",
-      "filename": "quory-1.0.11-win-x64-setup.exe",
-      "size": 130599094,
-      "sha256": "c500b7174ac2e72529691b51126c5209914880136887853d977710ef19dd88c9",
-      "url": "https://github.com/CNimmo16/quory/releases/download/%40quory%2Fclient%401.0.11/quory-1.0.11-win-x64-setup.exe"
+      "filename": "quory-1.1.0-win-x64-setup.exe",
+      "size": 130607485,
+      "sha256": "f7e78716c7880123d435e310e87e6ee2b94b53d42b8af898769d1564234269b2",
+      "url": "https://github.com/CNimmo16/quory/releases/download/%40quory%2Fclient%401.1.0/quory-1.1.0-win-x64-setup.exe"
     },
     {
       "id": "linux-x64-appimage",
-      "filename": "quory-1.0.11-linux-x86_64.AppImage",
-      "size": 155079728,
-      "sha256": "ef220c573f879850bf8d276d1960ad9d516b36c450214d2ceb74f6faa10e6e5c",
-      "url": "https://github.com/CNimmo16/quory/releases/download/%40quory%2Fclient%401.0.11/quory-1.0.11-linux-x86_64.AppImage"
+      "filename": "quory-1.1.0-linux-x86_64.AppImage",
+      "size": 155107524,
+      "sha256": "74ffb1d8af5ddb8e5a1255e4c76d7ad51d2fe1f92fa71bea2e87b7d91763f15e",
+      "url": "https://github.com/CNimmo16/quory/releases/download/%40quory%2Fclient%401.1.0/quory-1.1.0-linux-x86_64.AppImage"
     },
     {
       "id": "linux-x64-deb",
-      "filename": "quory-1.0.11-linux-amd64.deb",
-      "size": 117483176,
-      "sha256": "940b46b3e7d3bc3bc02080af54933b0d5e48666c6a5b4d4dd2e79cd2634370e4",
-      "url": "https://github.com/CNimmo16/quory/releases/download/%40quory%2Fclient%401.0.11/quory-1.0.11-linux-amd64.deb"
+      "filename": "quory-1.1.0-linux-amd64.deb",
+      "size": 117560536,
+      "sha256": "778daf2b4a66efe0bee2d9bc7f701645ccacb99dbb418ff71ea13e677103981c",
+      "url": "https://github.com/CNimmo16/quory/releases/download/%40quory%2Fclient%401.1.0/quory-1.1.0-linux-amd64.deb"
     }
   ]
 }
