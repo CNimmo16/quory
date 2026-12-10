@@ -137,7 +137,13 @@ jobs:
         with:
           node-version: 22.23.3
           cache: pnpm
-      - run: pnpm install --frozen-lockfile
+      # Not pwsh: on Windows it leaks PowerShell 7's PSModulePath into the
+      # powershell.exe that @posthog/cli's postinstall spawns, so Expand-Archive
+      # loads the PS7 module and fails with "Cannot find an overload for
+      # ExtractToDirectory".
+      - name: Install dependencies
+        shell: bash
+        run: pnpm install --frozen-lockfile
       - name: Verify release version
         env:
           RELEASE_VERSION: ${{ needs.determine-client-version.outputs.publishedClientVersion }}
